@@ -1,0 +1,8 @@
+{
+  "name": "ITCare Nexus — ระบบแจ้งปัญหาและแจ้งซ่อมคอมพิวเตอร์",
+  "description": "ระบบแจ้งปัญหาคอมพิวเตอร์และอุปกรณ์ไอทีสำหรับองค์กรและสถานศึกษา รองรับการแจ้งซ่อม ติดตามสถานะแบบเรียลไทม์ จัดการงานช่าง และแดชบอร์ดผู้ดูแลระบบ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
